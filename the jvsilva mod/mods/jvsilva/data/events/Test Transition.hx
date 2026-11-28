@@ -1,35 +1,35 @@
 function onEvent(e) {
     if (e.event.name != "Test Transition") return;
     
-    var shitMoves = new FlxSprite();
-    shitMoves.loadGraphic(Paths.image("testing"));
+    var shitfucker = new FlxSprite();
+    shitfucker.loadGraphic(Paths.image("testing"));
 
-    shitMoves.setGraphicSize(Std.int(FlxG.width * 1.5), FlxG.height);
-    shitMoves.updateHitbox();
+    shitfucker.setGraphicSize(Std.int(FlxG.width * 1.5), FlxG.height);
+    shitfucker.updateHitbox();
 
-    shitMoves.cameras = [camHUD];
-    shitMoves.scrollFactor.set(0, 0);
+    shitfucker.cameras = [camHUD];
+    shitfucker.scrollFactor.set(0, 0);
 
-    shitMoves.x = -shitMoves.width;
-    shitMoves.y = 0;
+    shitfucker.x = -shitfucker.width;
+    shitfucker.y = 0;
 
-    insert(members.length, shitMoves);
+    insert(members.length, shitfucker);
 
     var bbbbb = e.event.params[0];
 
     if (bbbbb == null)
         bbbbb = 4;
 
-    var stupidAssTime = (Conductor.stepCrochet * bbbbb) / 1000;
+    var fuckTime = (Conductor.stepCrochet * bbbbb) / 1000;
 
-    FlxTween.tween(shitMoves, {
+    FlxTween.tween(shitfucker, {
         x: FlxG.width
-    }, stupidAssTime, {
+    }, fuckTime, {
         ease: FlxEase.linear,
 
         onComplete: function(fuckOffScreen) {
-            remove(shitMoves, true);
-            shitMoves.destroy();
+            remove(shitfucker, true);
+            shitfucker.destroy();
         }
     });
 }

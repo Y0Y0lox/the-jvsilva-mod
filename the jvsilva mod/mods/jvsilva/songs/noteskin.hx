@@ -1,5 +1,4 @@
-// VS Shaggy noteskin for Codename Engine 1.0.1
-// Based on noteskin(2).hx. Place in YOUR_MOD/songs/.
+// HOW DO I GET THIS TO FUCKING WORK
 var NOTE_SKIN_PATH = "game/notes/NOTE_shag_assets";
 
 function getLineKeyCount(line) {
@@ -10,7 +9,6 @@ function getLineKeyCount(line) {
 }
 function getKeyCount(id) { return getLineKeyCount(strumLines.members[id]); }
 
-// Shaggy's actual scrolling-note sprite names (A-I).
 function getLaneLayout(keys) {
     switch (keys) {
         case 1: return ["E"];
@@ -18,7 +16,7 @@ function getLaneLayout(keys) {
         case 3: return ["A", "E", "D"];
         case 4: return ["A", "B", "C", "D"];
         case 5: return ["A", "B", "E", "C", "D"];
-        case 6: return ["A", "C", "D", "F", "B", "I"]; // Purple L, Green U, Red R, Yellow L, Cyan D, Blue R
+        case 6: return ["A", "C", "D", "F", "B", "I"]; // abcdefghijklmnopqrstuvwxyz now i know my alphabet i forgot thE FUCKING LYRICS
         case 7: return ["A", "B", "C", "E", "C", "B", "D"];
         case 8: return ["A", "B", "C", "D", "F", "G", "H", "I"];
         case 9: return ["A", "B", "C", "D", "E", "F", "G", "H", "I"];
@@ -59,13 +57,11 @@ function getReceptorFrame(prefix) {
 }
 function onStrumCreation(event) {
     event.sprite = NOTE_SKIN_PATH;
-    // This name is only an initial animation prefix for creation.
     event.animPrefix = getReceptorFrame(getLanePrefix(getKeyCount(event.player), event.strumID));
 }
 function onPostStrumCreation(event) {
     var strum = event.strum;
     var prefix = getLanePrefix(getKeyCount(event.player), event.strumID);
-    // IDLE RECEPTORS ARE GREY — NOT THE COLORED A-I SCROLLING FRAMES.
     strum.animation.addByPrefix("static", getReceptorFrame(prefix), 24, false);
     strum.animation.addByPrefix("pressed", prefix + " press", 24, false);
     strum.animation.addByPrefix("confirm", prefix + " confirm", 24, false);

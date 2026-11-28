@@ -1,5 +1,5 @@
 <!DOCTYPE codename-engine-character>
-<character sprite="Konan" icon="jibab">
+<character sprite="Konan" icon="konancho" color="#FFCE00">
 	<anim name="idle" anim="i" fps="12"/>
 	<anim name="singDOWN" anim="d" fps="12"/>
 	<anim name="singRIGHT" anim="r" fps="12"/>

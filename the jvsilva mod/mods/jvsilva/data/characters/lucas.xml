@@ -1,4 +1,4 @@
 <!DOCTYPE codename-engine-character>
-<character icon="lucas">
+<character icon="jvsilva" color="#000000">
 	<anim name="idle" anim="idle" loop="true" indices="1"/>
 </character>

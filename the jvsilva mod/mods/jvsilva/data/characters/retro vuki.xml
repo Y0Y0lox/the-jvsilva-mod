@@ -1,5 +1,5 @@
 <!DOCTYPE codename-engine-character>
-<character scale="1.8" antialiasing="false" icon="retrovuki" color="#FF0000">
+<character scale="1.8" antialiasing="false" color="#FF0000">
 	<anim name="idle" anim="idle"/>
 	<anim name="singDOWN" anim="up" x="-1" y="-1"/>
 	<anim name="singRIGHT" anim="left" x="1"/>

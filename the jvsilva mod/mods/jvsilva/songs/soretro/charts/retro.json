@@ -283,13 +283,15 @@
 			"name": "Play Animation"
 		}
 	],
-	"codenameChart": true,
 	"stage": "retro",
+	"codenameChart": true,
 	"scrollSpeed": 3.5,
 	"chartVersion": "1.6.0",
 	"strumLines": [
 		{
 			"keyCount": 4,
+			"strumScale": 0.85,
+			"position": "dad",
 			"notes": [
 				{
 					"id": 2,
@@ -1672,23 +1674,23 @@
 					"type": 0
 				}
 			],
+			"characters": [
+				"notsoretro"
+			],
+			"type": 0,
 			"visible": true,
 			"strumSpacing": 1.1,
 			"strumPos": [
 				0,
 				50
 			],
-			"position": "dad",
-			"strumScale": 0.85,
-			"vocalsSuffix": "",
 			"strumLinePos": 0.25,
-			"type": 0,
-			"characters": [
-				"notsoretro"
-			]
+			"vocalsSuffix": ""
 		},
 		{
 			"keyCount": 4,
+			"strumScale": 0.85,
+			"position": "boyfriend",
 			"notes": [
 				{
 					"id": 0,
@@ -2609,32 +2611,30 @@
 					"type": 0
 				}
 			],
+			"characters": [
+				"mrretro"
+			],
+			"type": 1,
 			"visible": true,
 			"strumSpacing": 1.1,
 			"strumPos": [
 				0,
 				50
 			],
-			"position": "boyfriend",
-			"strumScale": 0.85,
-			"vocalsSuffix": "",
 			"strumLinePos": 0.75,
-			"type": 1,
-			"characters": [
-				"mrretro"
-			]
+			"vocalsSuffix": ""
 		},
 		{
 			"keyCount": 4,
-			"strumScale": 1,
-			"position": "girlfriend",
 			"notes": [],
+			"position": "girlfriend",
+			"strumScale": 1,
+			"visible": false,
+			"scrollSpeed": null,
+			"type": 2,
 			"characters": [
 				"gf"
 			],
-			"type": 2,
-			"scrollSpeed": null,
-			"visible": false,
 			"strumPos": [
 				0,
 				50

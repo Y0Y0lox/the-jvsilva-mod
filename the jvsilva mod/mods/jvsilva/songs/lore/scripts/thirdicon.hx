@@ -10,7 +10,7 @@ function postCreate()
         for (char in sl.characters) {
             if (char == null) continue;
 
-            if (char.curCharacter == "pirlnon") {
+            if (char.curCharacter == "anon") {
                 isPlayer = false;
                 iconName = "anon";
                 baseScale = 1;

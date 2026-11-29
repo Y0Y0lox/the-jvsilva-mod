@@ -11,7 +11,7 @@ function create()
         var newDad = new Character(
             0,
             0,
-            "pirlnon",
+            "anon",
             stage.isCharFlipped("dad", false)
         );
 

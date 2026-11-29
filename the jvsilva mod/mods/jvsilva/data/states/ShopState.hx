@@ -33,8 +33,8 @@ function create() {
     if (FlxG.save.data.shopPurchases == null)
         FlxG.save.data.shopPurchases = [];
 
-    addItem("evil", "evil", 100, 700, 40, 0.6, "evil");
-    addItem("song2", "icon2", 500, 820, 310, 1.0, "normal");
+    addItem("evil", "evil", 100, 700, 25, 0.6, "evil");
+    addItem("the big pencil", "song2", 150, 820, 290, 0.6, "normal");
 
     coinsText = new FlxText(20, 20, 400, "", 28);
     coinsText.color = 0xFF000000;

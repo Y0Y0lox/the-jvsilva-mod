@@ -1,0 +1,7 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/big/" name="tbd">
+	<girlfriend x="-129.999996471368" y="-3039.99999495708"/>
+	<sprite x="-246.517310544335" sprite="stage" y="229.921173845543" type="none" scale="1.37321746170781" name="sprite_3"/>
+	<dad scalex="1.00000000000239" x="-215.370687043577" scaley="0.999999999997637" y="499.130711866345"/>
+	<boyfriend x="554.810484160407" y="208.727687809624"/>
+</stage>

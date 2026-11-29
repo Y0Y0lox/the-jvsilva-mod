@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="jao dingle.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="up0000" x="1213" y="0" width="256" height="429" frameX="-98" frameY="-16" frameWidth="427" frameHeight="450"/>
+	<SubTexture name="up0001" x="954" y="443" width="249" height="443" frameX="-104" frameY="-2" frameWidth="427" frameHeight="450"/>
+	<SubTexture name="left0000" x="338" y="0" width="313" height="443" frameX="-30" frameY="-2" frameWidth="427" frameHeight="450"/>
+	<SubTexture name="left0001" x="0" y="0" width="338" height="443" frameX="-1" frameY="-2" frameWidth="427" frameHeight="450"/>
+	<SubTexture name="right0000" x="954" y="0" width="259" height="443" frameX="-126" frameY="-2" frameWidth="427" frameHeight="450"/>
+	<SubTexture name="right0001" x="651" y="0" width="303" height="443" frameX="-126" frameY="-2" frameWidth="427" frameHeight="450"/>
+	<SubTexture name="down0000" x="278" y="443" width="276" height="443" frameX="-76" frameY="-2" frameWidth="427" frameHeight="450"/>
+	<SubTexture name="down0001" x="554" y="443" width="276" height="443" frameX="-76" frameY="-2" frameWidth="427" frameHeight="450"/>
+	<SubTexture name="idle0000" x="0" y="443" width="278" height="443" frameX="-76" frameY="-2" frameWidth="427" frameHeight="450"/>
+</TextureAtlas>

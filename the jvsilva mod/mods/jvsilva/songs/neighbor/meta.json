@@ -1,8 +1,8 @@
 {
 	"customValues": {},
-	"color": "#9271FD",
+	"color": "#FFEC6E",
 	"opponentModeAllowed": false,
-	"icon": "face",
+	"icon": "neighbor",
 	"difficulties": [
 		"hello"
 	],

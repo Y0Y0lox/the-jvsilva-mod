@@ -1,5 +1,5 @@
 <!DOCTYPE codename-engine-character>
-<character sprite="jao dingle" icon="the big pencil">
+<character sprite="jao dingle" icon="jvsilva" color="#49FF00">
 	<anim name="idle" anim="idle"/>
 	<anim name="singDOWN" anim="down"/>
 	<anim name="singRIGHT" anim="right"/>

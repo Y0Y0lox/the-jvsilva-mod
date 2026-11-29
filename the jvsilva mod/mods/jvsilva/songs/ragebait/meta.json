@@ -1,8 +1,8 @@
 {
 	"customValues": {},
-	"color": "#9271FD",
+	"color": "#FF0000",
 	"opponentModeAllowed": false,
-	"icon": "face",
+	"icon": "vuki",
 	"difficulties": [
 		"ragebait"
 	],

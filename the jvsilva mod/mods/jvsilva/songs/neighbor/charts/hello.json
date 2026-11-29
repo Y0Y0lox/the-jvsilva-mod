@@ -14,8 +14,8 @@
 			"name": "Camera Position"
 		}
 	],
-	"stage": "stage",
 	"codenameChart": true,
+	"stage": "stage",
 	"scrollSpeed": 3,
 	"chartVersion": "1.6.0",
 	"strumLines": [

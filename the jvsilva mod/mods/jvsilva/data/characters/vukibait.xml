@@ -1,5 +1,5 @@
 <!DOCTYPE codename-engine-character>
-<character sprite="vukibaiter" icon="vukibait">
+<character sprite="vukibaiter" icon="vuki" color="#FF0000">
 	<anim name="idle" anim="idle"/>
 	<anim name="singDOWN" anim="down" fps="12"/>
 	<anim name="singRIGHT" anim="right" fps="12"/>

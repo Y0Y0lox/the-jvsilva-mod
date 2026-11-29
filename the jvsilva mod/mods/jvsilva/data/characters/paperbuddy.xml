@@ -1,5 +1,5 @@
 <!DOCTYPE codename-engine-character>
-<character x="-500" sprite="budpap" camx="100">
+<character x="-500" sprite="budpap" camx="100" icon="buddy" color="#795000">
 	<anim name="idle" anim="idle" fps="12" loop="true"/>
 	<anim name="singDOWN" anim="down" x="1" fps="12"/>
 	<anim name="singRIGHT" anim="right" fps="12"/>

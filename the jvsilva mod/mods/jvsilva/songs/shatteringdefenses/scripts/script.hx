@@ -4,7 +4,6 @@ import flixel.FlxG;
 
 function create()
 {
-    // Replace Pirl (currently 100% for testing - change 1 to 0.10 for 10% easter egg)
     if (dad.curCharacter == "pirl" && Math.random() < 0.10)
     {
         var oldDad = dad;
@@ -26,10 +25,8 @@ function create()
 
         trace("ANON SPAWNED!");
 
-        // Preserve the exact current Voices.ogg volume
         var originalVolume = vocals.volume;
 
-        // Load anonymous vocals
         var anonPath = Paths.voices(
             SONG.meta.name,
             PlayState.difficulty,

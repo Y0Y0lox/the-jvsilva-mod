@@ -1,12 +1,14 @@
 {
 	"events": [],
-	"stage": "stage",
 	"codenameChart": true,
+	"stage": "stage",
 	"scrollSpeed": 3,
 	"chartVersion": "1.6.0",
 	"strumLines": [
 		{
 			"keyCount": 4,
+			"strumScale": 1,
+			"position": "dad",
 			"notes": [
 				{
 					"id": 3,
@@ -1894,7 +1896,7 @@
 				},
 				{
 					"id": 2,
-					"sLen": 409.090909090912,
+					"sLen": 409.090909090926,
 					"time": 83454.5454545455,
 					"type": 0
 				},
@@ -1906,7 +1908,7 @@
 				},
 				{
 					"id": 3,
-					"sLen": 409.090909090897,
+					"sLen": 409.090909090883,
 					"time": 84545.4545454546,
 					"type": 0
 				},
@@ -2116,7 +2118,7 @@
 				},
 				{
 					"id": 1,
-					"sLen": 272.727272727265,
+					"sLen": 272.727272727279,
 					"time": 105545.454545455,
 					"type": 0
 				},
@@ -2656,7 +2658,7 @@
 				},
 				{
 					"id": 2,
-					"sLen": 285.928350108617,
+					"sLen": 285.928350108588,
 					"time": 141308.6162538,
 					"type": 0
 				},
@@ -2692,7 +2694,7 @@
 				},
 				{
 					"id": 1,
-					"sLen": 296.985239029862,
+					"sLen": 296.985239029891,
 					"time": 142760.036191395,
 					"type": 0
 				},
@@ -2722,13 +2724,13 @@
 				},
 				{
 					"id": 3,
-					"sLen": 304.039593092544,
+					"sLen": 304.039593092573,
 					"time": 143657.972662443,
 					"type": 0
 				},
 				{
 					"id": 2,
-					"sLen": 306.466111910908,
+					"sLen": 306.466111910879,
 					"time": 143962.012255536,
 					"type": 0
 				},
@@ -2926,28 +2928,28 @@
 				},
 				{
 					"id": 2,
-					"sLen": 533.095095751254,
+					"sLen": 533.095095751225,
 					"time": 149537.001433564,
 					"type": 0
 				}
 			],
+			"characters": [
+				"dave"
+			],
+			"type": 0,
 			"visible": true,
 			"strumSpacing": 1,
 			"strumPos": [
 				0,
 				50
 			],
-			"position": "dad",
-			"strumScale": 1,
-			"vocalsSuffix": "-",
 			"strumLinePos": 0.25,
-			"type": 0,
-			"characters": [
-				"dave"
-			]
+			"vocalsSuffix": "-"
 		},
 		{
 			"keyCount": 4,
+			"strumScale": 1,
+			"position": "boyfriend",
 			"notes": [
 				{
 					"id": 0,
@@ -4325,7 +4327,7 @@
 				},
 				{
 					"id": 3,
-					"sLen": 409.090909090912,
+					"sLen": 409.090909090897,
 					"time": 77454.5454545455,
 					"type": 0
 				},
@@ -5267,7 +5269,7 @@
 				},
 				{
 					"id": 2,
-					"sLen": 272.727272727279,
+					"sLen": 272.727272727294,
 					"time": 104454.545454545,
 					"type": 0
 				},
@@ -6076,32 +6078,30 @@
 					"type": 0
 				}
 			],
+			"characters": [
+				"bf"
+			],
+			"type": 1,
 			"visible": true,
 			"strumSpacing": 1,
 			"strumPos": [
 				0,
 				50
 			],
-			"position": "boyfriend",
-			"strumScale": 1,
-			"vocalsSuffix": "-bf",
 			"strumLinePos": 0.75,
-			"type": 1,
-			"characters": [
-				"bf"
-			]
+			"vocalsSuffix": "-bf"
 		},
 		{
 			"keyCount": 4,
-			"notes": [],
-			"position": "girlfriend",
 			"strumScale": 1,
-			"visible": false,
-			"scrollSpeed": null,
-			"type": 2,
+			"position": "girlfriend",
+			"notes": [],
 			"characters": [
 				"gf"
 			],
+			"type": 2,
+			"scrollSpeed": null,
+			"visible": false,
 			"strumPos": [
 				0,
 				50

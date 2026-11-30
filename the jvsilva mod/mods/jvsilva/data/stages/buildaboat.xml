@@ -20,5 +20,5 @@
 	<sprite x="-1863.51536803582" sprite="methjew" y="1866.59676804513" type="none" scale="2.58447773616313" name="sprite_17"/>
 	<sprite x="-1349.31887447494" sprite="pirl" y="1954.22629587098" type="none" scale="2.44475904004724" name="sprite_18"/>
 	<sprite x="2402.57811161514" sprite="anon" y="547.336995822205" type="none" scale="0.989685527714124" name="sprite_19"/>
-	<sprite x="-1767.76695296637" sprite="goku" y="28.2842712474619" type="none" name="goku"/>
+	<sprite x="2612.01095049958" sprite="goku" y="391.881239619406" type="none" scale="0.626579514834188" name="goku"/>
 </stage>

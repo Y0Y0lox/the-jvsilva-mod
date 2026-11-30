@@ -1,8 +1,8 @@
 //  i fucking hate thiss tate
 var categorySongs = [
-    "jvs" => ["sharpenized", "fart", "jazzy", "andrew", "oxygen", "blissfulmatch", "shatteringdefenses"],
+    "jvs" => ["sharpenized", "fart", "jazzy", "oxygen", "blissfulmatch", "shatteringdefenses"],
     "bw" => ["lofee", "ragdoll", "speed", "wares", "bobicious", "house", "leave the damn internet", "lore", "nomod", "penis-whacker", "ragebait", "soretro", "super fucking happy", "variety", "yoyoupdate", "sharpenlzed"],
-    "shit" => ["achoastlcma", "children", "neighbor"]
+    "shit" => ["children", "neighbor"]
 ];
 
 function postCreate() {

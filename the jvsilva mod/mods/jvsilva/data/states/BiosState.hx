@@ -29,7 +29,6 @@ function create() {
                 color: "#00FF00",
                 antialiasing: true
             },
-
             {
                 filename: "yoyo",
                 title: "Y0Y0lox",
@@ -126,6 +125,55 @@ function create() {
                 title: "Jared",
                 description: "edit",
                 color: "#4A4A4A",
+                antialiasing: true
+            },
+            {
+                filename: "placeholder",
+                title: "Sonic",
+                description: "edit",
+                color: "#00008B",
+                antialiasing: true
+            },
+            {
+                filename: "placeholder",
+                title: "Bambi",
+                description: "edit",
+                color: "#00FF00",
+                antialiasing: true
+            },
+            {
+                filename: "placeholder",
+                title: "Suicide Mouse",
+                description: "edit",
+                color: "#4A4A4A",
+                antialiasing: true
+            },
+            {
+                filename: "placeholder",
+                title: "Senpai",
+                description: "edit",
+                color: "#FF6E00",
+                antialiasing: true
+            },
+            {
+                filename: "placeholder",
+                title: "Mario",
+                description: "edit",
+                color: "#FF0000",
+                antialiasing: true
+            },
+            {
+                filename: "placeholder",
+                title: "The Big Pencil",
+                description: "edit",
+                color: "#00FF00",
+                antialiasing: true
+            },
+            {
+                filename: "placeholder",
+                title: "Kikyo",
+                description: "WHAAAAAAAAAAAAAAAAAAAAAAAAAAAAT",
+                color: "#00BBFF",
                 antialiasing: true
             }
         ],

@@ -51,17 +51,73 @@ function create() {
                 antialiasing: true
             },
             {
-                filename: "placeholder",
+                filename: "anon",
                 title: "Anon",
                 description: "edit",
                 color: "#00FFFF",
                 antialiasing: true
             },
             {
-                filename: "placeholder",
+                filename: "evildiamond",
                 title: "Evil Diamond",
                 description: "EVIIIIIIIIIIIIILLLLLL",
                 color: "#00008B",
+                antialiasing: true
+            },
+            {
+                filename: "lucas",
+                title: "Lucas",
+                description: ". . .",
+                color: "#00FFFF",
+                antialiasing: true
+            },
+            {
+                filename: "konancho",
+                title: "Konan",
+                description: "edit",
+                color: "#FF6E00",
+                antialiasing: true
+            },
+            {
+                filename: "buddy",
+                title: "Buddy",
+                description: "edit",
+                color: "#EABDBC",
+                antialiasing: true
+            },
+            {
+                filename: "neighbor",
+                title: "The Neighbor",
+                description: "edit",
+                color: "#00008B",
+                antialiasing: true
+            },
+            {
+                filename: "verity",
+                title: "Verity",
+                description: "Hey! It's me! It's Verity!",
+                color: "#FFBD31",
+                antialiasing: true
+            },
+            {
+                filename: "goku",
+                title: "Goku",
+                description: "edit",
+                color: "#FF6E00",
+                antialiasing: true
+            },
+            {
+                filename: "badware",
+                title: "Badware",
+                description: "edit",
+                color: "#00FF00",
+                antialiasing: true
+            },
+            {
+                filename: "jared",
+                title: "Jared",
+                description: "edit",
+                color: "#4A4A4A",
                 antialiasing: true
             }
         ],

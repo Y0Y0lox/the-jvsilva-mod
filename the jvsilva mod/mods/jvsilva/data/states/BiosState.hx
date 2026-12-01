@@ -107,7 +107,7 @@ function create() {
                 antialiasing: true
             },
             {
-                filename: "badware",
+                filename: "badwart",
                 title: "Badware",
                 description: "edit",
                 color: "#00FF00",

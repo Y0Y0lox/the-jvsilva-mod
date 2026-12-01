@@ -30,7 +30,7 @@ function postCreate() {
 
     // Warning Description
     bodyText = new FlxText(100, 240, FlxG.width - 200, 
-        "This song IS A JOKE!!!\n\nJVSILVA READ A QUOTE ON HIS SCREEN - y0y0lox", 28);
+        "This song IS A JOKE!!!\n\nJVSILVA IS NOT A PEDOPHILE, AND THE WHOLE\n\nWAS BASED OFF OF HIM READING A QUOTE!!!\n\nJVSILVA IS NOT A PEDOPHILE. - y0y0lox", 28);
     bodyText.setFormat(Paths.font("vcr.ttf"), 28, FlxColor.WHITE, "center");
     bodyText.cameras = [warningCam];
     add(bodyText);

@@ -1753,15 +1753,13 @@
 			"name": "Camera Movement"
 		}
 	],
-	"stage": "vukiretro",
 	"codenameChart": true,
+	"stage": "retro",
 	"scrollSpeed": 3.5,
 	"chartVersion": "1.6.0",
 	"strumLines": [
 		{
 			"keyCount": 4,
-			"strumScale": 1,
-			"position": "dad",
 			"notes": [
 				{
 					"id": 1,
@@ -4038,23 +4036,23 @@
 					"type": 0
 				}
 			],
-			"characters": [
-				"retro vuki"
-			],
-			"type": 0,
 			"visible": true,
 			"strumSpacing": 1,
 			"strumPos": [
 				0,
 				50
 			],
+			"position": "dad",
+			"strumScale": 1,
+			"vocalsSuffix": "",
 			"strumLinePos": 0.25,
-			"vocalsSuffix": ""
+			"type": 0,
+			"characters": [
+				"retro vuki"
+			]
 		},
 		{
 			"keyCount": 4,
-			"strumScale": 1,
-			"position": "boyfriend",
 			"notes": [
 				{
 					"id": 1,
@@ -6331,30 +6329,32 @@
 					"type": 0
 				}
 			],
-			"characters": [
-				"notsoretro"
-			],
-			"type": 1,
 			"visible": true,
 			"strumSpacing": 1,
 			"strumPos": [
 				0,
 				50
 			],
+			"position": "dad",
+			"strumScale": 1,
+			"vocalsSuffix": "",
 			"strumLinePos": 0.75,
-			"vocalsSuffix": ""
+			"type": 1,
+			"characters": [
+				"notsoretro"
+			]
 		},
 		{
 			"keyCount": 4,
-			"notes": [],
-			"position": "girlfriend",
 			"strumScale": 1,
-			"visible": false,
-			"scrollSpeed": null,
-			"type": 2,
+			"position": "girlfriend",
+			"notes": [],
 			"characters": [
 				"gf"
 			],
+			"type": 2,
+			"scrollSpeed": null,
+			"visible": false,
 			"strumPos": [
 				0,
 				50

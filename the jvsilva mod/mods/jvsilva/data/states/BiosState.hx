@@ -29,18 +29,26 @@ function create() {
                 color: "#00FF00",
                 antialiasing: true
             },
+
+            {
+                filename: "yoyo",
+                title: "Y0Y0lox",
+                description: "The FCOTA (fattest of them all)! ",
+                color: "#00BBFF",
+                antialiasing: false
+            },
+            {
+                filename: "placeholder",
+                title: "Philooxy",
+                description: "edit",
+                color: "#FF0000",
+                antialiasing: true
+            },
             {
                 filename: "pirl",
                 title: "Pirl",
                 description: "edit (im lazy)",
                 color: "#800080",
-                antialiasing: true
-            },
-            {
-                filename: "yoyo",
-                title: "Y0Y0lox",
-                description: "edit (he's a chud)",
-                color: "#00BBFF",
                 antialiasing: true
             },
             {
@@ -102,14 +110,14 @@ function create() {
             {
                 filename: "goku",
                 title: "Goku",
-                description: "edit",
+                description: "Hey! It's me, Goku!",
                 color: "#FF6E00",
                 antialiasing: true
             },
             {
                 filename: "badwart",
                 title: "Badware",
-                description: "edit",
+                description: "S0ME GUY N4M3D 2011J4X5 TH1NK5 1 570L3 H15 G1RL, BU7 I D0N'7 3VEN KN0W WH0 5H3 15",
                 color: "#00FF00",
                 antialiasing: true
             },
@@ -131,7 +139,7 @@ function create() {
         },
 
         textSettings: {
-            descFont: "vcr",
+            descFont: "MainMenuFont",
             descSize: 20,
             descBorderColor: "#000000",
             descBorderSize: 1

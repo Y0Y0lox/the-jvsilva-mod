@@ -1,3 +1,4 @@
 freeplay
+bios
 options
 credits

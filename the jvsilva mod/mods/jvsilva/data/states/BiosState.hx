@@ -68,7 +68,7 @@ function create() {
                 filename: "lucas",
                 title: "Lucas",
                 description: ". . .",
-                color: "#00FFFF",
+                color: "#FF0000",
                 antialiasing: true
             },
             {

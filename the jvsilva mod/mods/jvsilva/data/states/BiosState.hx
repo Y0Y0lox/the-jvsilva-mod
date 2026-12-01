@@ -89,7 +89,7 @@ function create() {
                 filename: "neighbor",
                 title: "The Neighbor",
                 description: "edit",
-                color: "#00008B",
+                color: "#a1400b",
                 antialiasing: true
             },
             {

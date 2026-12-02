@@ -21,4 +21,5 @@
 	<sprite x="-1349.31887447494" sprite="pirl" y="1954.22629587098" type="none" scale="2.44475904004724" name="sprite_18"/>
 	<sprite x="2402.57811161514" sprite="anon" y="547.336995822205" type="none" scale="0.989685527714124" name="sprite_19"/>
 	<sprite x="2612.01095049958" sprite="goku" y="391.881239619406" type="none" scale="0.626579514834188" name="goku"/>
+	<sprite x="2816" sprite="daniel" y="564" type="none" scalex="1.12698412698413" angle="-0.719363382323245" scaley="1.16635160680529" name="daniel"/>
 </stage>

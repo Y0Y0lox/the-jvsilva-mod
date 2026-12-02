@@ -1,5 +1,5 @@
 <!DOCTYPE codename-engine-character>
-<character x="180" y="300" camx="-75" camy="50" icon="jvsilva" color="#00FF00">
+<character x="180" y="300" camx="-75" camy="50" color="#00FF00">
 	<anim name="idle" anim="idle" loop="true"/>
 	<anim name="singDOWN" anim="down" x="58" y="-94"/>
 	<anim name="singRIGHT" anim="right" x="80"/>

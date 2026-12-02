@@ -42,3 +42,28 @@ function postCreate() {
     changeSelection(1);
     for (i in 0...grpSongs.members.length) grpSongs.members[i].targetY = i - curSelected;
 }
+
+
+// i wanna die - pirl
+var lastDisplay:String = "";
+var lastIcon:String = "";
+var lastSelected:Int = -1;
+
+function postUpdate(elapsed:Float) {
+    if (curSong == null || grpSongs == null) return;
+
+    var displayName = curSong.displayName;
+    var iconName = curSong.icon;
+
+    if (curSelected != lastSelected || displayName != lastDisplay) {
+        grpSongs.members[curSelected].text = displayName;
+        lastDisplay = displayName;
+        lastSelected = curSelected;
+    }
+
+    if (curSelected != lastSelected || iconName != lastIcon) {
+        iconArray[curSelected].setIcon(iconName);
+        lastIcon = iconName;
+    }
+}
+

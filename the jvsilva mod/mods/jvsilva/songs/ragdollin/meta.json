@@ -1,0 +1,15 @@
+{
+	"customValues": {},
+	"color": "#BD9371",
+	"opponentModeAllowed": false,
+	"icon": "buddy",
+	"difficulties": [
+		"hard"
+	],
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "Ragdollin",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 113
+}

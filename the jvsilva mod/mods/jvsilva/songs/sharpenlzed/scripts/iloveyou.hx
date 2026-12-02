@@ -1,6 +1,10 @@
 import funkin.backend.system.framerate.Framerate;
 import lime.app.Application;
 
+import openfl.display.Sprite;
+import openfl.display.Bitmap;
+import openfl.display.BitmapData;
+
 var shittyshitshit:Int;
 
 var windowY:Float = Application.current.window.y;
@@ -15,6 +19,8 @@ function postCreate() {
 
     camHUD.visible = false;
 
+    FlxG.mouse.visible = true;
+
     Application.current.window.borderless = true;
     Application.current.window.opacity = 0;
 
@@ -24,6 +30,10 @@ function postCreate() {
     FlxTween.tween(Application.current.window, { opacity: 1 }, 7.5, { ease: FlxEase.quartInOut });
     FlxTween.tween(Application.current.window, { y: windowY }, 7.5, { ease: FlxEase.quartInOut });
     
+    if (FlxG.autoPause == true) {
+        FlxG.autoPause = false;
+        autopauseWasOn = true;
+    };
 }
 
 function onCountdown(event) {
@@ -32,14 +42,30 @@ function onCountdown(event) {
 
 function onGamePause(event) {
     event.cancel();
-    final gaySexWindow = Lib.application.createWindow({
+    var gaySexWindowProp = {
         width: 400,
-        height: 400,
+        height: 410,
         x: 0,
         y: 0,
         title: "Hey There!",
-        resizable: false
-    });
+        resizable: false,
+        alwaysOnTop: true,
+        context: {
+            background: 0x1E1E2E
+        }
+    };
+    gaySexWindow = Application.current.createWindow(gaySexWindowProp);
+
+
+    var bitmap = new Bitmap(BitmapData.fromFile(Paths.image("game/luCAS")));
+
+    bitmap.x = 0;
+    bitmap.y = 0;
+    bitmap.width = 400;
+    bitmap.height = 410;
+
+    gaySexWindow.stage.addChild(bitmap);
+
 }
 
 function destroy() {
@@ -47,4 +73,7 @@ function destroy() {
     Application.current.window.borderless = false;
     Application.current.window.opacity = 1;
     Application.current.window.y = windowY;
+    if (autopauseWasOn == true) {
+        FlxG.autoPause = true;
+    }
 }

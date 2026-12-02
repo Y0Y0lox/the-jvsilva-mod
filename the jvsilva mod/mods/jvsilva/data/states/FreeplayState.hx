@@ -43,27 +43,69 @@ function postCreate() {
     for (i in 0...grpSongs.members.length) grpSongs.members[i].targetY = i - curSelected;
 }
 
-
-// i wanna die - pirl
+// i wanna die send help (and matt) - pirl
 var lastDisplay:String = "";
 var lastIcon:String = "";
 var lastSelected:Int = -1;
+var lastDifficulty:Int = -1;
+var lastCategory:String = null;
+var savedVariant:Null<String> = null;
+var savedDifficulty:String = "";
+var lastIconSelected:Int = -1;
 
 function postUpdate(elapsed:Float) {
     if (curSong == null || grpSongs == null) return;
 
+    if (nativeFreeplayCategory != lastCategory) {
+        lastCategory = nativeFreeplayCategory;
+        savedVariant = curSong.variant;
+        savedDifficulty = curDifficulties[curDifficulty];
+        lastSelected = curSelected;
+        lastDifficulty = curDifficulty;
+        lastDisplay = "";
+        lastIcon = "";
+        lastIconSelected = -1;
+    } else if (curSelected != lastSelected) {
+        var variantIndex = -1;
+
+        for (i in 0...curDiffMetaKeys.length) {
+            if (curDiffMetaKeys[i] == savedVariant) {
+                if (curDifficulties[i] == savedDifficulty) {
+                    variantIndex = i;
+                    break;
+                }
+                if (variantIndex == -1) variantIndex = i;
+            }
+        }
+
+        if (variantIndex != -1 && variantIndex != curDifficulty) {
+            changeDiff(variantIndex - curDifficulty, true);
+        }
+
+        lastSelected = curSelected;
+        lastDifficulty = curDifficulty;
+    } else if (curDifficulty != lastDifficulty) {
+        savedVariant = curSong.variant;
+        savedDifficulty = curDifficulties[curDifficulty];
+        lastDifficulty = curDifficulty;
+    }
+
     var displayName = curSong.displayName;
     var iconName = curSong.icon;
 
-    if (curSelected != lastSelected || displayName != lastDisplay) {
-        grpSongs.members[curSelected].text = displayName;
-        lastDisplay = displayName;
-        lastSelected = curSelected;
+    if (curSelected < grpSongs.members.length) {
+        if (displayName != lastDisplay || curSelected != lastSelected) {
+            grpSongs.members[curSelected].text = displayName;
+            lastDisplay = displayName;
+        }
     }
 
-    if (curSelected != lastSelected || iconName != lastIcon) {
-        iconArray[curSelected].setIcon(iconName);
-        lastIcon = iconName;
+    if (curSelected < iconArray.length && iconArray[curSelected] != null) {
+        if (iconName != lastIcon || curSelected != lastIconSelected) {
+            iconArray[curSelected].setIcon(iconName);
+            lastIcon = iconName;
+            lastIconSelected = curSelected;
+        }
     }
 }
 

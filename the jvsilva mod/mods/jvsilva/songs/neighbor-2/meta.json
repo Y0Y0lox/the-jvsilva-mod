@@ -1,0 +1,15 @@
+{
+	"customValues": {},
+	"color": "#FFEC6E",
+	"opponentModeAllowed": false,
+	"icon": "neighbor",
+	"difficulties": [
+		"hello"
+	],
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "neighbor 2",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 181
+}

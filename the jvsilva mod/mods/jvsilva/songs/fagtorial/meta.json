@@ -1,0 +1,15 @@
+{
+	"customValues": {},
+	"color": "#9271FD",
+	"opponentModeAllowed": true,
+	"icon": "diamond",
+	"difficulties": [
+		"hard"
+	],
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "Fagtorial",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 100
+}

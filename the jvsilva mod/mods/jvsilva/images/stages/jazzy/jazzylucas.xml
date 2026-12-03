@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="jazzylucas.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="jazzylucas0000" x="218" y="0" width="216" height="444" frameX="2" frameY="2" frameWidth="212" frameHeight="440"/>
+	<SubTexture name="jazzylucas0001" x="0" y="0" width="218" height="445" frameX="2" frameY="2" frameWidth="214" frameHeight="441"/>
+</TextureAtlas>

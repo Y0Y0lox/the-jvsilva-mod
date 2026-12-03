@@ -2,7 +2,7 @@
 var categorySongs = [
     "jvs" => ["sharpenized", "fart", "jazzy", "oxygen", "blissfulmatch", "shatteringdefenses"],
     "bw" => ["lofee", "ragdoll", "ragdollin", "silliness", "speed", "wares", "bobicious", "house", "leave the damn internet", "lore", "nomod", "penis-whacker", "ragebait", "soretro", "super fucking happy", "variety", "yoyoupdate", "sharpenlzed"],
-    "shit" => ["fagtorial", "children", "neighbor", "neighbor-2"]
+    "shit" => ["fagtorial", "children", "neighbor", "neighbor-2", "neighbor-3"]
 ];
 
 function postCreate() {

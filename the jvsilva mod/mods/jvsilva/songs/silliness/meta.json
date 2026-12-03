@@ -1,0 +1,15 @@
+{
+	"color": "#790000",
+	"customValues": {},
+	"opponentModeAllowed": false,
+	"difficulties": [
+		"hard"
+	],
+	"icon": "burgers",
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "Silliness",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 142
+}

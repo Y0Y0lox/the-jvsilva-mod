@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character scale="1.75" camx="100" camy="400" icon="icon-philooxy" color="#FFCECE">
+	<anim name="idle" anim="idle" x="-74.14" y="-187.51"/>
+	<anim name="singDOWN" anim="down" x="-85.71" y="-186.69"/>
+	<anim name="singRIGHT" anim="right" x="-87.2" y="-181.94"/>
+	<anim name="singLEFT" anim="left" x="-45.46" y="-179.51"/>
+	<anim name="singUP" anim="up" x="-69.71" y="-177.83"/>
+</character>

@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-stage>
+<stage fmlPsychStageUI="normal" name="veryEVILrayteamstage" zoom="0.8">
+	<sprite x="-465" updateHitbox="true" sprite="stages/veryEVILrayteamstage/asset-1" y="-436" scale="2" name="sprite2"/>
+	<sprite x="-465" updateHitbox="true" sprite="stages/veryEVILrayteamstage/asset-2" y="-207" scale="2" name="sprite1"/>
+	<girlfriend x="499" y="179"/>
+	<dad camxoffset="100" x="-10" y="177"/>
+	<boyfriend camxoffset="-350" x="1281" camyoffset="-50" y="182"/>
+</stage>

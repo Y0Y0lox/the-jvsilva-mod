@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="stickguy.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="i0000" x="1288" y="0" width="644" height="644" frameX="2" frameY="2" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="groove0000" x="1932" y="644" width="644" height="644" frameX="2" frameY="2" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="groove0001" x="1288" y="644" width="644" height="644" frameX="2" frameY="2" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="groove0002" x="0" y="644" width="644" height="644" frameX="2" frameY="2" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="groove0003" x="1932" y="0" width="644" height="644" frameX="2" frameY="2" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="groove0004" x="644" y="644" width="644" height="644" frameX="2" frameY="2" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="groove0005" x="644" y="0" width="644" height="644" frameX="2" frameY="2" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="groove0006" x="0" y="0" width="644" height="644" frameX="2" frameY="2" frameWidth="640" frameHeight="640"/>
+</TextureAtlas>

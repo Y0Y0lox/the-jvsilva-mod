@@ -1,0 +1,14 @@
+{
+	"opponentModeAllowed": false,
+	"difficulties": [
+		"hard"
+	],
+	"icon": "face",
+	"color": "#9271FD",
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "ball-licker-sex-420",
+	"beatsPerMeasure": 4,
+	"needsVoices": false,
+	"bpm": 165
+}

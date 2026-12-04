@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-stage>
+<!-- Imported from Psych Engine by Funkin Mod Lab -->
+<stage name="pissfuck" fmlPsychStageUI="normal" zoom="0.35">
+	<girlfriend x="400" y="130"/>
+	<dad x="100" y="100"/>
+	<box name="sprite1" width="10000" height="10000" x="-3543" y="-5216" scroll="1" updateHitbox="true" antialiasing="false" color="FFFFFF"/>
+	<box name="sprite2" width="5000" height="5000" x="-4980" y="-2572" scroll="1" updateHitbox="true" antialiasing="false" color="000000"/>
+	<box name="sprite3" width="5000" height="5000" x="2311" y="-2225" scroll="1" updateHitbox="true" antialiasing="false" color="000000"/>
+	<boyfriend x="770" y="100" camxoffset="50" camyoffset="-350"/>
+</stage>

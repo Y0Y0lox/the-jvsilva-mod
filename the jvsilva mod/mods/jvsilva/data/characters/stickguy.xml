@@ -1,0 +1,8 @@
+<!-- Importado de Psych Engine por Funkin Mod Lab -->
+<character sprite="stickguy" icon="stickguy" color="#A1A1A1" x="0" y="0" camx="-90" camy="70" scale="1" centercam="true" holdTime="2" flipX="true" antialiasing="false">
+	<anim name="idle" anim="i" fps="24" loop="true"/>
+	<anim name="singLEFT" anim="groove" fps="30" loop="false"/>
+	<anim name="singDOWN" anim="groove" fps="30" loop="false"/>
+	<anim name="singUP" anim="groove" fps="30" loop="false"/>
+	<anim name="singRIGHT" anim="groove" fps="30" loop="false"/>
+</character>

@@ -3,7 +3,8 @@
 	"customValues": {},
 	"opponentModeAllowed": false,
 	"difficulties": [
-		"hard"
+		"hard",
+		"burger"
 	],
 	"icon": "burgers",
 	"coopAllowed": false,

@@ -6,7 +6,6 @@ import funkin.menus.MainMenuState;
 var shopkeeperX = 180;
 var shopkeeperY = 0;
 var shopkeeperScale = 1.0;
-
 var items = [];
 var coinsText;
 var messageText;

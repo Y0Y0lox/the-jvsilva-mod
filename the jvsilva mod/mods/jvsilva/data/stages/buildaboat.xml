@@ -8,9 +8,9 @@
 	<sprite x="687.294922357768" sprite="yoyorender" y="571.250001300517" type="beat" scale="1.498046875" name="sprite_8"/>
 	<sprite x="1070.81569480947" sprite="yoyoplush" y="707.284271247462" type="beat" scale="1.21" name="sprite_6"/>
 	<dad x="-358.750025087239" y="373.749987200383"/>
-	<sprite x="3420.00000000211" sprite="jazzylucas" y="1385.99999999205" type="beat" scalex="-1.73" scaley="1.8" name="lucas"/>
+	<sprite x="3428.40896415465" sprite="jazzylucas" y="1369.18207168698" type="beat" scalex="-1.73" scaley="1.8" name="lucas"/>
 	<boyfriend x="1203.70582074315" y="379.999999998855"/>
-	<sprite x="3087.9802963882" sprite="konancho" y="1466.04660477481" type="none" scale="2.99014778325089" name="sprite_16"/>
+	<sprite x="3087.98030262222" sprite="konancho" y="1466.04660363495" type="none" scale="2.99014778325089" name="sprite_16"/>
 	<sprite x="-2004.43957186215" sprite="neighbor" y="1335.32492894826" type="none" scale="1.7050922319524" name="sprite_13"/>
 	<sprite x="-1987.76777978437" sprite="jared" y="1573.34822211471" type="none" scale="1.05819236340384" name="sprite_10"/>
 	<sprite x="-961.665222413705" sprite="verity" y="1972.82791951047" type="none" scale="1.90509667991878" name="sprite_12"/>
@@ -21,5 +21,5 @@
 	<sprite x="2402.57811161514" sprite="anon" y="547.336995822205" type="none" scale="0.989685527714124" name="sprite_19"/>
 	<sprite x="2612.01095049958" sprite="goku" y="391.881239619406" type="none" scale="0.626579514834188" name="goku"/>
 	<sprite x="2816" sprite="daniel" y="564" type="none" scalex="1.12698412698413" angle="-0.719363382323245" scaley="1.16635160680529" name="daniel"/>
-	<sprite x="2791.65757212638" sprite="2011jaxs" y="1368.95872837711" type="none" scalex="2.71021174984653" scaley="2.42753007425985" name="2011jaxs"/>
+	<sprite x="2774.83463310907" sprite="2011jaxs" y="1457.25719818522" type="none" scalex="2.71021180545416" scaley="2.42753007425985" name="2011jaxs"/>
 </stage>

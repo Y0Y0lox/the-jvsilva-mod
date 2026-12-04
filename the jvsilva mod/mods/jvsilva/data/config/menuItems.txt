@@ -2,3 +2,4 @@ freeplay
 bios
 options
 credits
+shop

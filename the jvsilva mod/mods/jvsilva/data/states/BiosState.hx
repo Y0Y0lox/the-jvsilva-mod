@@ -17,7 +17,6 @@ var leftBar:FlxSprite;
 var rightBar:FlxSprite;
 
 function create() {
-    FlxG.stage.window.title = "The Jvsilva Mod - Bios";
     FlxG.mouse.visible = true;
 
     data = {

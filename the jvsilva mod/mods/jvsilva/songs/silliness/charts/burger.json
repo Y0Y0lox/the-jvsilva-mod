@@ -1,0 +1,498 @@
+{
+	"events": [
+		{
+			"params": [
+				1,
+				false,
+				0.25,
+				"CLASSIC",
+				"In"
+			],
+			"time": 1690.14084507042,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				0,
+				false,
+				0.25,
+				"CLASSIC",
+				"In"
+			],
+			"time": 2957.74647887324,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				1,
+				false,
+				0.25,
+				"CLASSIC",
+				"In"
+			],
+			"time": 5070.42253521127,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				false,
+				1.1,
+				"camGame",
+				0.25,
+				"linear",
+				"In",
+				"direct",
+				false
+			],
+			"time": 5070.42253521127,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				0,
+				false,
+				0.25,
+				"CLASSIC",
+				"In"
+			],
+			"time": 8450.70422535211,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				2,
+				false,
+				0.25,
+				"CLASSIC",
+				"In"
+			],
+			"time": 11830.985915493,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				false,
+				1,
+				"camGame",
+				0.25,
+				"linear",
+				"In",
+				"direct",
+				false
+			],
+			"time": 12676.0563380282,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				false,
+				0.95,
+				"camGame",
+				0.25,
+				"linear",
+				"In",
+				"direct",
+				false
+			],
+			"time": 12992.9577464789,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				false,
+				0.9,
+				"camGame",
+				0.25,
+				"linear",
+				"In",
+				"direct",
+				false
+			],
+			"name": "Camera Zoom",
+			"time": 13098.5915492958
+		},
+		{
+			"params": [
+				false,
+				1.05,
+				"camGame",
+				0.25,
+				"linear",
+				"In",
+				"direct",
+				false
+			],
+			"time": 13204.2253521127,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				false,
+				1,
+				"camGame",
+				0.25,
+				"linear",
+				"In",
+				"direct",
+				false
+			],
+			"time": 13415.4929577465,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				0,
+				false,
+				0.25,
+				"CLASSIC",
+				"In"
+			],
+			"time": 13521.1267605634,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				false,
+				-1,
+				8,
+				"camHUD"
+			],
+			"time": 13521.1267605634,
+			"name": "Camera Flash"
+		},
+		{
+			"params": [
+				1,
+				false,
+				0.25,
+				"CLASSIC",
+				"In"
+			],
+			"name": "Camera Movement",
+			"time": 14788.7323943662
+		},
+		{
+			"params": [
+				0,
+				false,
+				0.25,
+				"CLASSIC",
+				"In"
+			],
+			"time": 15000,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				1,
+				false,
+				0.25,
+				"CLASSIC",
+				"In"
+			],
+			"name": "Camera Movement",
+			"time": 17323.9436619718
+		},
+		{
+			"params": [
+				0,
+				false,
+				0.25,
+				"CLASSIC",
+				"In"
+			],
+			"time": 18169.014084507,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				1,
+				false,
+				0.25,
+				"CLASSIC",
+				"In"
+			],
+			"name": "Camera Movement",
+			"time": 19014.0845070423
+		},
+		{
+			"params": [
+				0,
+				true,
+				8,
+				"quint",
+				"Out"
+			],
+			"name": "Camera Movement",
+			"time": 20281.6901408451
+		},
+		{
+			"params": [
+				1,
+				false,
+				0.25,
+				"CLASSIC",
+				"In"
+			],
+			"time": 21760.5633802817,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				0,
+				false,
+				0.25,
+				"CLASSIC",
+				"In"
+			],
+			"name": "Camera Movement",
+			"time": 22183.0985915493
+		}
+	],
+	"codenameChart": true,
+	"stage": "stage",
+	"scrollSpeed": 3,
+	"chartVersion": "1.6.0",
+	"strumLines": [
+		{
+			"keyCount": 4,
+			"strumScale": 1,
+			"position": "dad",
+			"notes": [
+				{
+					"id": 2,
+					"sLen": 739.43661971831,
+					"time": 2957.74647887324,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 633.802816901409,
+					"time": 3802.81690140845,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 211.267605633802,
+					"time": 13521.1267605634,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 15000,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 15211.2676056338,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 316.901408450705,
+					"time": 16056.338028169,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 105.633802816901,
+					"time": 16267.6056338028,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 316.901408450703,
+					"time": 16478.8732394366,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 316.901408450703,
+					"time": 16901.4084507042,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 316.901408450703,
+					"time": 18169.014084507,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 316.901408450703,
+					"time": 18169.014084507,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 316.901408450707,
+					"time": 18591.5492957746,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 20704.2253521127,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 20915.4929577465,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 21338.0281690141,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 316.901408450707,
+					"time": 21549.2957746479,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 22394.3661971831,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 22605.6338028169,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 23028.1690140845,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 23239.4366197183,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 316.901408450707,
+					"time": 23239.4366197183,
+					"type": 0
+				}
+			],
+			"characters": [
+				"burgers"
+			],
+			"type": 0,
+			"scrollSpeed": null,
+			"visible": true,
+			"strumPos": [
+				0,
+				50
+			],
+			"strumLinePos": 0.25
+		},
+		{
+			"keyCount": 4,
+			"strumScale": 1,
+			"position": "boyfriend",
+			"notes": [
+				{
+					"id": 1,
+					"sLen": 316.901408450703,
+					"time": 14788.7323943662,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 316.901408450703,
+					"time": 17323.9436619718,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 316.901408450703,
+					"time": 17746.4788732394,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 316.901408450703,
+					"time": 18169.014084507,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 316.901408450703,
+					"time": 19014.0845070423,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 316.901408450703,
+					"time": 19436.6197183099,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 316.901408450703,
+					"time": 19859.1549295775,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 211.267605633802,
+					"time": 20281.6901408451,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 21760.5633802817,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 21971.8309859155,
+					"type": 0
+				}
+			],
+			"characters": [
+				"bf"
+			],
+			"type": 1,
+			"scrollSpeed": null,
+			"visible": true,
+			"strumPos": [
+				0,
+				50
+			],
+			"strumLinePos": 0.75
+		},
+		{
+			"keyCount": 4,
+			"strumScale": 1,
+			"position": "girlfriend",
+			"notes": [],
+			"characters": [
+				"gf"
+			],
+			"type": 2,
+			"scrollSpeed": null,
+			"visible": false,
+			"strumPos": [
+				0,
+				50
+			],
+			"strumLinePos": 0.5
+		}
+	],
+	"noteTypes": []
+}

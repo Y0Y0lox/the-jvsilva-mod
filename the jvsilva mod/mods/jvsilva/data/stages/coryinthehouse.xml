@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-stage>
+<!-- Imported from Psych Engine by Funkin Mod Lab -->
+<stage name="coryinthehouse" fmlPsychStageUI="normal" zoom="0.8">
+	<girlfriend x="400" y="130"/>
+	<sprite name="sprite1" sprite="stages/coryinthehouse/asset-2" x="-851" y="-410" scroll="1" scalex="10" scaley="10" updateHitbox="true" color="FFFFFF"/>
+	<dad x="-37" y="350" camxoffset="0" camyoffset="100"/>
+	<boyfriend x="1165" y="337" camxoffset="0" camyoffset="-150"/>
+</stage>

@@ -17,7 +17,7 @@ function getLaneLayout(keys) {
         case 4: return ["A", "B", "C", "D"];
         case 5: return ["A", "B", "E", "C", "D"];
         case 6: return ["A", "C", "D", "F", "B", "I"]; // abcdefghijklmnopqrstuvwxyz now i know my alphabet i forgot thE FUCKING LYRICS
-        case 7: return ["A", "B", "C", "E", "C", "B", "D"];
+        case 7: return ["A", "C", "D", "E", "F", "B", "I"];
         case 8: return ["A", "B", "C", "D", "F", "G", "H", "I"];
         case 9: return ["A", "B", "C", "D", "E", "F", "G", "H", "I"];
         default: return ["A", "B", "C", "D"];
@@ -37,7 +37,7 @@ function getCharacterDirection(keys, lane) {
         case 4: dirs = [0, 1, 2, 3];
         case 5: dirs = [0, 1, 2, 2, 3];
         case 6: dirs = [0, 2, 3, 0, 1, 3];
-        case 7: dirs = [0, 1, 2, 2, 2, 1, 3];
+        case 7: dirs = [0, 1, 3, 2, 0, 1, 3];
         case 8: dirs = [0, 1, 2, 3, 0, 1, 2, 3];
         case 9: dirs = [0, 1, 2, 3, 2, 0, 1, 2, 3];
         default: dirs = [0, 1, 2, 3];

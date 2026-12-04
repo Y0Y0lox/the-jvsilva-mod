@@ -175,6 +175,27 @@ function create() {
                 description: "WHAAAAAAAAAAAAAAAAAAAAAAAAAAAAT",
                 color: "#00BBFF",
                 antialiasing: true
+            },
+            {
+                filename: "burgers",
+                title: "Burgers",
+                description: "edit",
+                color: "#FF0000",
+                antialiasing: true
+            },
+            {
+                filename: "2011jaxs",
+                title: "2011jaxs",
+                description: "edit",
+                color: "#4A4A4A",
+                antialiasing: true
+            },
+            {
+                filename: "Nightmare_animatronic",
+                title: "Nightmare",
+                description: "edit",
+                color: "#4A4A4A",
+                antialiasing: true
             }
         ],
 

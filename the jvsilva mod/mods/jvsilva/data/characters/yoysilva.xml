@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character camx="-250" camy="175" icon="jvsilva" color="#00FF11">
+	<anim name="idle" anim="idle" x="311" y="4"/>
+	<anim name="singDOWN" anim="down" x="292" y="-17"/>
+	<anim name="singRIGHT" anim="right" x="244" y="7"/>
+	<anim name="singLEFT" anim="left" x="315" y="6"/>
+	<anim name="singUP" anim="up" x="312" y="3"/>
+</character>

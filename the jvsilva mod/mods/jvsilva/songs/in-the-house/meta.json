@@ -1,6 +1,15 @@
 {
-	"bpm": 110.0,
+	"customValues": {},
+	"color": "#9271FD",
+	"opponentModeAllowed": false,
 	"difficulties": [
 		"hard"
-	]
+	],
+	"icon": "cory",
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "in-the-house",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 110
 }

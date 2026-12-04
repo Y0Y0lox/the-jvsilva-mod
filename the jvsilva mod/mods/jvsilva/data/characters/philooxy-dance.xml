@@ -1,8 +1,8 @@
 <!DOCTYPE codename-engine-character>
-<character sprite="philooxydance" icon="icon-philooxy" color="#FFCECE">
-	<anim name="idle" anim="idle" x="15" y="-185"/>
-	<anim name="singDOWN" x="-12" y="-215"/>
-	<anim name="singRIGHT" x="-11" y="-228"/>
-	<anim name="singLEFT" x="15" y="-235"/>
-	<anim name="singUP" x="24" y="-235"/>
+<character sprite="philooxydance" camx="100" camy="300" icon="icon-philooxy" color="#FFCECE">
+	<anim name="idle" anim="idle" x="15" y="-320"/>
+	<anim name="singDOWN" x="-10" y="-308"/>
+	<anim name="singRIGHT" x="-27" y="-318"/>
+	<anim name="singLEFT" x="-33" y="-356"/>
+	<anim name="singUP" x="-28" y="-363"/>
 </character>

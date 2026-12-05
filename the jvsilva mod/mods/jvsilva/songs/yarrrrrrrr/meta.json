@@ -1,0 +1,15 @@
+{
+	"customValues": {},
+	"color": "#9271FD",
+	"opponentModeAllowed": false,
+	"icon": "pirl",
+	"difficulties": [
+		"pirate"
+	],
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "yarrrrrrrr",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 100
+}

@@ -1,0 +1,15 @@
+{
+	"customValues": {},
+	"color": "#9271FD",
+	"opponentModeAllowed": false,
+	"icon": "diamond",
+	"difficulties": [
+		"faker"
+	],
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "faker",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 103
+}

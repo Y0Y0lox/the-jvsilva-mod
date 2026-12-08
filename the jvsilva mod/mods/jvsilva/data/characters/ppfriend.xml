@@ -1,0 +1,18 @@
+<!DOCTYPE codename-engine-character>
+<character y="250" sprite="bf" flipX="true" camy="50" isPlayer="true" icon="bffnm" color="#0000FF">
+	<anim name="idle" anim="BF idle dance" x="-59" y="-35" indices="0"/>
+	<anim name="singDOWN" anim="BF NOTE DOWN" x="-74" y="-86" indices="0"/>
+	<anim name="singRIGHT" anim="BF NOTE RIGHT" x="-101" y="-37" indices="0"/>
+	<anim name="singLEFT" anim="BF NOTE LEFT" x="-51" y="-42" indices="0"/>
+	<anim name="singUP" anim="BF NOTE UP" x="-97" y="-5" indices="0"/>
+	<anim name="BF hit" anim="BF hit"/>
+	<anim name="BF HEY!!" anim="BF HEY!!"/>
+	<anim name="bf pre attack" anim="bf pre attack"/>
+	<anim name="BF idle shaking" anim="BF idle shaking"/>
+	<anim name="boyfriend dodge" anim="boyfriend dodge"/>
+	<anim name="BF NOTE UP MISS" anim="BF NOTE UP MISS"/>
+	<anim name="boyfriend attack" anim="boyfriend attack"/>
+	<anim name="BF NOTE DOWN MISS" anim="BF NOTE DOWN MISS"/>
+	<anim name="BF NOTE LEFT MISS" anim="BF NOTE LEFT MISS"/>
+	<anim name="BF NOTE RIGHT MISS" anim="BF NOTE RIGHT MISS"/>
+</character>

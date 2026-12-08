@@ -1,5 +1,5 @@
 <!DOCTYPE codename-engine-character>
-<character scale="3" flipX="true" camx="100" camy="275" icon="cory" color="#FF0000" holdTime="10" centercam="true">
+<character scale="3" flipX="true" camx="100" camy="275" color="#FF0000" holdTime="10" centercam="true">
 	<anim name="idle" anim="idle" x="-114" y="-158"/>
 	<anim name="singLEFT" anim="left" x="-92" y="-106"/>
 	<anim name="singDOWN" anim="down" x="-73" y="-97"/>

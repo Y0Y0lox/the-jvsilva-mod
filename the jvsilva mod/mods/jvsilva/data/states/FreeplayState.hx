@@ -1,7 +1,7 @@
 //  i fucking hate thiss tate
 var categorySongs = [
     "jvs" => ["sharpenized", "fart", "jazzy", "oxygen", "blissfulmatch", "shatteringdefenses"],
-    "bw" => ["lofee", "ragdoll", "ragdollin", "silliness", "speed", "wares", "bobicious", "pencil-dodging-old", "house", "lore", "nomod", "penis-whacker", "ragebait", "soretro", "variety", "yoyoupdate", "sharpenlzed"],
+    "bw" => ["lofee", "ragdoll", "ragdollin", "silliness", "speed", "wares", "bobicious", "faker", "pencil-dodging-old", "house", "ate", "lore", "nomod", "penis-whacker", "ragebait", "soretro", "variety", "yoyoupdate", "sharpenlzed"],
     "shit" => ["fagtorial", "ball-licker-sex-420", "children", "neighbor", "neighbor-2", "neighbor-3", "in-the-house",  "leave the damn internet", "super fucking happy"]
 ];
 

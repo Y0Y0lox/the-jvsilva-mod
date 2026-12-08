@@ -1,0 +1,14 @@
+{
+    "params": [
+        {
+            "name": "Character",
+            "type": "DropDown('yoyo', 'konan')",
+            "defaultValue": "yoyo"
+        },
+        {
+            "name": "Duration",
+            "type": "Float(0.1, 10, 0.1, 2)",
+            "defaultValue": 1.5
+        }
+    ]
+}

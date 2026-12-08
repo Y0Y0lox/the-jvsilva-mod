@@ -1,12 +1,167 @@
 {
-	"events": [],
-	"codenameChart": true,
+	"events": [
+		{
+			"params": [
+				"yoyo",
+				0.2
+			],
+			"time": 23250,
+			"name": "Jumpscare"
+		},
+		{
+			"params": [
+				"yoyo",
+				0.2
+			],
+			"name": "Jumpscare",
+			"time": 23400
+		},
+		{
+			"params": [
+				"yoyo",
+				0.2
+			],
+			"time": 23550,
+			"name": "Jumpscare"
+		},
+		{
+			"params": [
+				"yoyo",
+				0.5
+			],
+			"name": "Jumpscare",
+			"time": 23700
+		},
+		{
+			"params": [
+				"yoyo",
+				0.5
+			],
+			"name": "Jumpscare",
+			"time": 33300
+		},
+		{
+			"params": [
+				"yoyo",
+				0.2
+			],
+			"time": 40350,
+			"name": "Jumpscare"
+		},
+		{
+			"params": [
+				"yoyo",
+				0.2
+			],
+			"name": "Jumpscare",
+			"time": 40500
+		},
+		{
+			"params": [
+				"yoyo",
+				0.2
+			],
+			"time": 42600,
+			"name": "Jumpscare"
+		},
+		{
+			"params": [
+				"yoyo",
+				0.2
+			],
+			"name": "Jumpscare",
+			"time": 42750
+		},
+		{
+			"params": [
+				"yoyo",
+				0.5
+			],
+			"time": 42900,
+			"name": "Jumpscare"
+		},
+		{
+			"params": [
+				"yoyo",
+				0.5
+			],
+			"time": 47700,
+			"name": "Jumpscare"
+		},
+		{
+			"params": [
+				"yoyo",
+				0.2
+			],
+			"time": 52050,
+			"name": "Jumpscare"
+		},
+		{
+			"params": [
+				"yoyo",
+				0.2
+			],
+			"name": "Jumpscare",
+			"time": 52200
+		},
+		{
+			"params": [
+				"yoyo",
+				0.2
+			],
+			"time": 52350,
+			"name": "Jumpscare"
+		},
+		{
+			"params": [
+				"yoyo",
+				0.5
+			],
+			"name": "Jumpscare",
+			"time": 52500
+		},
+		{
+			"params": [
+				"yoyo",
+				0.2
+			],
+			"name": "Jumpscare",
+			"time": 61650
+		},
+		{
+			"params": [
+				"yoyo",
+				0.2
+			],
+			"time": 61800,
+			"name": "Jumpscare"
+		},
+		{
+			"params": [
+				"yoyo",
+				0.2
+			],
+			"name": "Jumpscare",
+			"time": 61950
+		},
+		{
+			"params": [
+				"yoyo",
+				0.5
+			],
+			"time": 62100,
+			"name": "Jumpscare"
+		}
+	],
 	"stage": "stage",
+	"codenameChart": true,
 	"scrollSpeed": 3,
 	"chartVersion": "1.6.0",
 	"strumLines": [
 		{
 			"keyCount": 4,
+			"strumScale": 0.75,
+			"position": "dad",
 			"notes": [
 				{
 					"id": 3,
@@ -1077,23 +1232,23 @@
 					"type": 0
 				}
 			],
+			"characters": [
+				"yoyolox"
+			],
+			"type": 0,
 			"visible": true,
 			"strumSpacing": 1,
 			"strumPos": [
 				0,
 				50
 			],
-			"position": "dad",
-			"strumScale": 0.75,
-			"vocalsSuffix": "-dad",
 			"strumLinePos": 0.2,
-			"type": 0,
-			"characters": [
-				"yoyolox"
-			]
+			"vocalsSuffix": "-dad"
 		},
 		{
 			"keyCount": 6,
+			"strumScale": 0.75,
+			"position": "boyfriend",
 			"notes": [
 				{
 					"id": 1,
@@ -2812,23 +2967,23 @@
 					"type": 0
 				}
 			],
+			"characters": [
+				"jvsilva"
+			],
+			"type": 1,
 			"visible": true,
 			"strumSpacing": 1,
 			"strumPos": [
 				0,
 				50
 			],
-			"position": "boyfriend",
-			"strumScale": 0.75,
-			"vocalsSuffix": "-jvs",
 			"strumLinePos": 0.75,
-			"type": 1,
-			"characters": [
-				"jvsilva"
-			]
+			"vocalsSuffix": "-jvs"
 		},
 		{
 			"keyCount": 4,
+			"strumScale": 1,
+			"position": "girlfriend",
 			"notes": [
 				{
 					"id": 1,
@@ -3509,20 +3664,18 @@
 					"type": 0
 				}
 			],
+			"characters": [
+				"konancho"
+			],
+			"type": 2,
 			"visible": false,
 			"strumSpacing": 1,
 			"strumPos": [
 				0,
 				50
 			],
-			"position": "girlfriend",
-			"strumScale": 1,
-			"vocalsSuffix": "",
 			"strumLinePos": 0.25,
-			"type": 2,
-			"characters": [
-				"konancho"
-			]
+			"vocalsSuffix": ""
 		}
 	],
 	"noteTypes": []

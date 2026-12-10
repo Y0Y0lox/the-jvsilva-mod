@@ -1,10 +1,16 @@
 <!DOCTYPE codename-engine-character>
 <character x="-650" y="-100" sprite="diamond" scale="0.8" icon="diamond" color="#00BBFF">
-	<anim name="idle" anim="idle" fps="12" loop="true"/>
+	<anim name="idle" anim="idle" fps="12" loop="true" indices="0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28"/>
 	<anim name="singDOWN" anim="down" fps="12"/>
 	<anim name="singRIGHT" anim="right" fps="12"/>
 	<anim name="singLEFT" anim="left" fps="12"/>
 	<anim name="singUP" anim="up" fps="12"/>
 	<anim name="eh" anim="eh" fps="12"/>
-	<anim name="death" anim="death" fps="12" loop="true"/>
+	<anim name="yippeee" anim="yippeee" fps="12"/>
+	<anim name="transition" anim="transition" fps="12"/>
+	<anim name="idle-alt" anim="idle-alt" fps="12" loop="true"/>
+	<anim name="singDOWN-alt" anim="singDOWN-alt" fps="12"/>
+	<anim name="singRIGHT-alt" anim="singRIGHT-alt" fps="12"/>
+	<anim name="singLEFT-alt" anim="singLEFT-alt" fps="12"/>
+	<anim name="singUP-alt" anim="singUP-alt" fps="12"/>
 </character>

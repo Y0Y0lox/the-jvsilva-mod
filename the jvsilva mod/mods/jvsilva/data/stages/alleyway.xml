@@ -1,0 +1,7 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/alleyway/" name="alleyway">
+	<sprite type="none" scale="2" sprite="alleyway" name="alleyway"/>
+	<girlfriend x="246.456813228064" y="240.443344871042"/>
+	<dad x="-75.0932119510777" y="234.687043882948"/>
+	<boyfriend x="1042.0677519994" y="124.243661069253"/>
+</stage>

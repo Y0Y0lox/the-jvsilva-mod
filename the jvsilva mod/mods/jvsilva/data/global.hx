@@ -5,6 +5,10 @@ import lime.app.Application;
 
 static var nativeFreeplayCategory:String = "jvs";
 
+var redirectStates:Map<FlxState, String> = [
+    TitleState => "penisSucker"
+];
+
 function preStateSwitch() {
     var next = FlxG.game._requestedState;
     if (Std.isOfType(FlxG.state, MainMenuState) && Std.isOfType(next, FreeplayState)) {
